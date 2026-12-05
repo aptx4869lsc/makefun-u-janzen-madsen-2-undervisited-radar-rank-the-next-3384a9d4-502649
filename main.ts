@@ -9,3 +9,4 @@ const line =
 mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, 'entry.txt'), line + '\n');
 writeFileSync(join(outputDir, 'line.txt'), line + '\n');
+// rev 4
